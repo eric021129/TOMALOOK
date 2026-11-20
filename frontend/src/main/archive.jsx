@@ -1,5 +1,5 @@
 import "./archive.css";
-import testImage from "./assets/test.png";
+import testImage from "../assets/test.png";
 
 function ArchiveCard() {
   return (
