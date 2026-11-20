@@ -1,9 +1,10 @@
 import "./archive.css";
+import testImage from "./assets/test.png";
 
 function ArchiveCard() {
   return (
     <button className="look-card" type="button">
-      <img src="/src/assets/test.png" alt="" />
+      <img src={testImage} alt="" />
 
       <span className="look-card__body">
         <span className="look-card__category">브랜드 행사</span>
