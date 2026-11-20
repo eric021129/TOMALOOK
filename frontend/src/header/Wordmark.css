@@ -1,0 +1,64 @@
+.wordmark {
+  display: block;
+  justify-self: start;
+  width: max-content;
+  white-space: nowrap;
+  color: #14171f;
+  font:
+    500 26px/1.08 Georgia,
+    "Times New Roman",
+    serif;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+  user-select: none;
+  margin-left: 10px;
+}
+
+.wordmark-eye {
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 0.015em #fff;
+  transform: translateY(0.04em) scaleY(0.91);
+  transform-origin: center 0.875em;
+}
+
+.wordmark-eye::before,
+.wordmark-eye::after {
+  content: "";
+  position: absolute;
+  left: calc(50% + 0.018em);
+  transform: translateX(-50%);
+}
+
+.wordmark-lashes {
+  position: absolute;
+  top: -0.103em;
+  left: calc(50% + 0.018em);
+  width: 0.55em;
+  height: 0.342em;
+  transform: translateX(-50%);
+  color: #000000;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.wordmark-eye::after {
+  top: 0.44em;
+  width: 0.39em;
+  height: 0.44em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@media (max-width: 560px) {
+  .wordmark {
+    font-size: 23px;
+  }
+}
+
+.site-footer .wordmark {
+  flex: none;
+  font-size: 19px;
+}

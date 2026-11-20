@@ -1,0 +1,97 @@
+.searchbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.searchbox h1 {
+  font:
+    500 clamp(41px, 5.2vw, 58px)/1.05 Georgia,
+    "Times New Roman",
+    serif;
+  letter-spacing: -0.03em;
+  margin: 100px 0 0 0;
+}
+.rainbow {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 100%;
+  isolation: isolate;
+  border-bottom: #dbdbdb solid 1px;
+}
+
+.rainbow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/src/assets/rainbow.jpg") center / 100% 100%;
+  opacity: 0.15;
+  mask-image: radial-gradient(
+    ellipse closest-side at center,
+    rgb(0, 0, 0) 30%,
+    transparent 100%
+  );
+}
+
+.searchbox p {
+  position: absolute;
+  margin: 0;
+  color: #353d51;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-wrap: nowrap;
+}
+
+.searchbox-input {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 10px;
+  border: 1px solid #dfe4ed;
+  border-radius: 20px;
+  width: 650px;
+  height: 60px;
+  background-color: white;
+}
+
+.searchbox-input:focus-within {
+  outline: 1px solid rgb(198, 198, 198);
+}
+
+.searchbox-input svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  fill: none;
+  stroke: #4d576a;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.searchbox-input input {
+  border: none;
+  flex-grow: 1;
+  height: 100%;
+}
+
+.searchbox-input input:focus {
+  outline: none;
+}
+
+.searchbox-input button {
+  padding: 10px 25px;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  background: #222834;
+  color: white;
+  font-size: 14px;
+  font-weight: 400;
+}
