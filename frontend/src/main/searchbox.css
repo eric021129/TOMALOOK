@@ -18,7 +18,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 200px;
+  height: 175px;
   width: 100%;
   isolation: isolate;
   border-bottom: #dbdbdb solid 1px;
@@ -27,13 +27,14 @@
 .rainbow::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: 0 0 0 0;
+  transform: scale(1.5);
   z-index: -1;
   background: url("/src/assets/rainbow.jpg") center / 100% 100%;
-  opacity: 0.15;
+  opacity: 0.1;
   mask-image: radial-gradient(
     ellipse closest-side at center,
-    rgb(0, 0, 0) 30%,
+    rgb(0, 0, 0) 35%,
     transparent 100%
   );
 }
@@ -42,7 +43,7 @@
   position: absolute;
   margin: 0;
   color: #353d51;
-  top: 40px;
+  top: 20px;
   left: 50%;
   transform: translateX(-50%);
   text-wrap: nowrap;
